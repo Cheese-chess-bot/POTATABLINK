@@ -1,15 +1,16 @@
 Reference,Part,SKU,Required quantity,Order quantity,Unit price INR,Total INR,Supplier URL,Notes
-U1,NE555P DIP-8,1745917,1,1,23.00,23.00,https://robu.in/product/ne555p-texas-instruments-timer-single-precision-100-khz-pdip-8/,Direct product link supplied; price and quantity from cart
-U2,CD4017BE DIP-16,1086446,1,1,22.00,22.00,https://robu.in/product/1-month-warranty-1353/,Direct product link supplied; price and quantity from cart
-RV1,50k 3296W trimmer,1427139,1,1,20.00,20.00,https://robu.in/product/50k-pot_3296w/,Direct product link supplied; price and quantity from cart
-C1,10uF 25V electrolytic THT,616592,1,14,0.75,10.50,https://robu.in/product/10-uf-25v-through-hole-electrolytic-capacitor-pack-of-40/,Direct product link supplied; price and quantity from cart
-C2,10nF 50V ceramic 103 THT,1089842,1,14,0.72,10.08,https://robu.in/product/0-01uf-103-ceramic-capacitor-dip-pack-of-50/,Direct product link supplied; price and quantity from cart
-D1-D10,5mm red DIP LED,616130,10,14,0.72,10.08,https://robu.in/product/5mm-red-dip-led-pack-of-50/,Direct product link supplied; price and quantity from cart
-"R1,R2",1k 0.25W axial resistor,897012,2,5,2.07,10.35,https://robu.in/product/ntl-mcf-0-25w-1k-through-hole-resistor-1-kohm-mcf-series-250-mw-%c2%b1-5-axial-leaded-250-v/,Direct product link supplied; price and quantity from cart
-R3,3.3k 0.25W metal film resistor,,1,36,0.28,10.08,https://robu.in/product/3-3k-ohm-0-25w-metal-film-resistor-pack-of-100/,Direct product link supplied; price and quantity from cart
-J1,2.54mm 1x40 male straight short header strip,1114172,1,2,9.00,18.00,https://robu.in/product/2-54mm-1x40-pin-male-single-row-straight-short-header-strip-pack-of-3/,Direct product link supplied; price and quantity from cart; only 2 pins required
-Power,T-type 9V battery snap 15cm,R260083,1,1,24.00,24.00,https://robu.in/product/t-type-9v-battery-clips-connector-buckle-with-15cm/,Direct product link supplied; price and quantity from cart
-PCB,Custom 2-layer FR4 PCB 82 x 90 mm,,1,5,180.00,900.00,https://robu.in/product/online-pcb-manufacturing-service/,Quoted manufacturing cost; PCB shipping and additional GST if applicable not confirmed
+U1,NE555P DIP-8,1745917,1,1,23.00,23.00,https://robu.in/product/ne555p-texas-instruments-timer-single-precision-100-khz-pdip-8/,Timer IC
+U2,CD4017BE DIP-16,1086446,1,1,22.00,22.00,https://robu.in/product/1-month-warranty-1353/,Decade counter
+RV1,50k 3296W trimmer,1427139,1,1,20.00,20.00,https://robu.in/product/50k-pot_3296w/,Speed adjustment
+C1,10uF 25V electrolytic THT,616592,1,14,0.75,10.50,https://robu.in/product/10-uf-25v-through-hole-electrolytic-capacitor-pack-of-40/,Minimum order quantity
+C2,10nF 50V ceramic 103 THT,1089842,1,14,0.72,10.08,https://robu.in/product/0-01uf-103-ceramic-capacitor-dip-pack-of-50/,Minimum order quantity
+D1-D10,5mm red DIP LED,616130,10,14,0.72,10.08,https://robu.in/product/5mm-red-dip-led-pack-of-50/,Minimum order quantity
+"R1,R2",1k 0.25W axial resistor,897012,2,5,2.07,10.35,https://robu.in/product/ntl-mcf-0-25w-1k-through-hole-resistor-1-kohm-mcf-series-250-mw-%c2%b1-5-axial-leaded-250-v/,Minimum order quantity
+R3,3.3k 0.25W metal film resistor,,1,36,0.28,10.08,https://robu.in/product/3-3k-ohm-0-25w-metal-film-resistor-pack-of-100/,Minimum order quantity
+J1,2.54mm 1x40 male straight long header strip,539076,1,1,14.00,14.00,https://robu.in/product/2-54mm-1x40-pin-male-single-row-straight-long-header-strip-pack-of-3/,Replacement header; estimated price; only 2 pins required
+Power,T-type 9V battery snap 15cm,R260083,1,1,24.00,24.00,https://robu.in/product/t-type-9v-battery-clips-connector-buckle-with-15cm/,Battery connector
+PCB,Custom 2-layer FR4 PCB 82 x 90 mm,,1,5,180.00,900.00,https://robu.in/product/online-pcb-manufacturing-service/,Minimum order of 5 PCBs
 Power,Existing 9V battery,,1,0,0.00,0.00,,Already owned; measured 6.8V
-Shipping,Standard component shipping,,,1,49.00,49.00,,Confirmed checkout charge; excludes any separate PCB shipping
-TOTAL,Known project cost,,,,,1107.09,,Component subtotal INR 158.09; PCB delivery and additional tax if applicable pending
+Shipping,Component shipping,,,1,49.00,49.00,,Standard shipping
+Shipping,PCB shipping,,,1,49.00,49.00,,Separate PCB order
+TOTAL,Estimated project cost,,,,,1152.09,,Includes both shipping charges; replacement header price and additional PCB GST subject to confirmation
